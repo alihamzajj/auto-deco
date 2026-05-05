@@ -1,0 +1,24 @@
+{
+  "name": "art-deco-auto-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js backend for Art Deco Auto frontend",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^9.6.0",
+    "nanoid": "^5.1.5",
+    "zod": "^3.25.76"
+  }
+}
